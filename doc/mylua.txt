@@ -1,5 +1,6 @@
+*RF-HELP_MANUAL_CUSTOM_1*
+
 ==========================================================================================
-*RF-help_manual_custom_1*
 
 :helptags doc                                       for updating
 
@@ -9,7 +10,7 @@ vim.g        for const on editor
 local OS = vim.loop.os_uname().sysname
 
 ==========================================================================================
-*RF-folders*    
+FOLDERS
 
     zf                         create A folder's file
 
@@ -21,7 +22,7 @@ local OS = vim.loop.os_uname().sysname
 
 
 ==========================================================================================
-*RF-script_with_class*
+SCRIPT-WITH-CLASS
 
 local Obj = {}
 Obj.__index = Obj
@@ -38,7 +39,7 @@ end
 function Obj:method1() end
 
 ==========================================================================================
-*RF-menu-nvim-custom*    helper create menu in nvim
+MENU-NVIM-CUSTOM
 
 local pickers = require('telescope.pickers')
 local sorters = require('telescope.sorters')

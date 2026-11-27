@@ -1,17 +1,19 @@
+*RF-HELP_WINDOWS*
+
 =========================================================
-*RF-pagine-senza-certificato*
+SE-IL-BROWSER-NON-FA-APRIRE-LA-PAGINA-SENZA-CERTIFICATO-VALIDO
 
 digitare sulla pagina senza certificato "thisisunsafe"
 
 
 =========================================================
-*RF-reset-Windows-license*
+RESET-WINDOWS-LICENSE
 
 slmgr /rearm
 
 
 ==========================================================================================
-*RF-docs_csc.exe*
+DOCS_CSC
 
 you can find the tool in "C:\Windows\Microsoft.NET\Framework\v4.0.30319\csc.exe"
 and use it for generating dlls or exe like:
@@ -21,7 +23,7 @@ for exe -> csc.exe /target:exe /out:$exe $source
 
 
 ==========================================================================================
-*RF-powershell*
+POWERSHELL
 
 * an example of a powershell parameter
 ```
@@ -51,7 +53,7 @@ for exe -> csc.exe /target:exe /out:$exe $source
 
 
 ==========================================================================================
-*RF-GUI_System*
+GUI_System
 
 compmgmt.msc: Gestione computer
 devmgmt.msc: Gestione dispositivi

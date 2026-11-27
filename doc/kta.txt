@@ -1,6 +1,16 @@
+*RF-TTA*
+
 ========================================================================
-*RF-kta-help*
+VAR-FROM-PROCCESS-TO-PROJECTBUILDER
 
 for using a kta variable on projec builder
     pXDoc.ParentFolder.XValues.ItemByName("KTA.InputVariable.JOBID").Value
+
+========================================================================
+UPDATE-VALUE-FROM-JS-ON-TTA-FROM
+
+Forms.SDK.GetControlValue(name)
+Forms.SDK.GetFormVariableValue(name)
+Forms.SDK.UpdateControlValue(name, value)
+Forms.SDK.UpdateFormVariableValue(name, value)
 

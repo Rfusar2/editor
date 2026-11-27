@@ -1,7 +1,7 @@
 ==========================================================================================
-*RF-ubuntu-server*
+*RF-UBUNTU-SERVER*
 
-### FIREWALL ###
+FIREWALL
 
 con 'ufw' puoi controllare il firewall
 
@@ -21,7 +21,7 @@ per il controllo
 
 
 ==========================================================================================
-### OLLAMA ###
+OLLAMA
 
 per mettere in ascolto su tutte le porte
 

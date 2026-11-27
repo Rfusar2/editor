@@ -1,5 +1,5 @@
 ==========================================================================================
-*RF-custom_snippets*
+*RF-CUSTOM_SNIPPETS*
 
 custom_snippets
 
@@ -7,7 +7,6 @@ filetype
 
     cs:
         - sql
-        - service
         - kta-main
         - kta-debug
         - kta-parser

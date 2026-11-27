@@ -1,5 +1,5 @@
 ==========================================================================================
-*RF-GitDocs*    Git
+*RF-GITDOCS*    Git
 
 
     git log -2                         return last two commits
