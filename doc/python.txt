@@ -1,0 +1,60 @@
+*RF-PYTHON*
+
+==========================================================================================
+SERVICE_WINDOWS
+
+per creare un servizio windows bisogna installare la libreria "pywin32"
+che è una libreria che si connette con le API interne del sistema operativo
+
+> pip install pywin32
+
+### ESEMPIO ###
+
+import win32serviceutil
+import win32service
+import win32event
+import servicemanager
+import sys
+
+def PROGRAM(stop_event):
+    while True:
+        if win32event.WaitForSingleObject(stop_event, 0) == win32event.WAIT_OBJECT_0:
+            break
+        
+        # CODICE #
+
+        result = win32event.WaitForSingleObject(stop_event, 5 * 60 * 1000)
+        if result == win32event.WAIT_OBJECT_0: break
+
+
+
+class TestService(win32serviceutil.ServiceFramework):
+    _svc_name_ = "NOME_SERVIZIO"
+    _svc_display_name_ = "NOME VISUALIZZATO NEL services.msc"
+    _svc_description_ = "DESCRIZIONE SERVIZIO"
+
+    def __init__(self, args):
+        super().__init__(args)
+        self.stop_event = win32event.CreateEvent(None, 0, 0, None)
+
+    def SvcStop(self):
+        self.ReportServiceStatus(win32service.SERVICE_STOP_PENDING)
+        win32event.SetEvent(self.stop_event)
+
+    def SvcDoRun(self):
+        servicemanager.LogInfoMsg("Service starting")
+        self.ReportServiceStatus(win32service.SERVICE_RUNNING)
+
+        try:
+            PROGRAM(self.stop_event)
+        finally:
+            servicemanager.LogInfoMsg("Service stopping")
+
+
+if __name__ == "__main__":
+    if len(sys.argv) == 1:
+        servicemanager.Initialize()
+        servicemanager.PrepareToHostSingle(TestService)
+        servicemanager.StartServiceCtrlDispatcher()
+    else:
+        win32serviceutil.HandleCommandLine(TestService)
