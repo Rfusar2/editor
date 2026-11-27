@@ -1,4 +1,10 @@
 =========================================================
+*RF-pagine-senza-certificato*
+
+digitare sulla pagina senza certificato "thisisunsafe"
+
+
+=========================================================
 *RF-reset-Windows-license*
 
 slmgr /rearm
@@ -15,9 +21,9 @@ for exe -> csc.exe /target:exe /out:$exe $source
 
 
 ==========================================================================================
-*RF-custom-powershell*
+*RF-powershell*
 
-an example of a powershell parameter
+* an example of a powershell parameter
 ```
 [Parameter(
     Mandatory = $false,
@@ -31,10 +37,21 @@ an example of a powershell parameter
 [string]$Action
 ```
 
+* search port open (example porta 26)
+
+- netstat -ano | findstr :26
+
+* search tasklist
+
+- tasklist /FI "PID eq <pidid>" or get-process -id <pidid>
+
+* kill process (con Forza)
+
+- taskkill /PID 2128 /F
 
 
 ==========================================================================================
-*RF-GUI-System*
+*RF-GUI_System*
 
 compmgmt.msc: Gestione computer
 devmgmt.msc: Gestione dispositivi
@@ -53,3 +70,5 @@ per trovare altri:
 
 
 msinfo32 -> per vedere i dettagli del pc
+
+msiexe /?

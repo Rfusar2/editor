@@ -41,3 +41,46 @@ snippet cmd
     )
     
     args = cmd.parse_args()
+snippet service
+    import win32serviceutil
+    import win32service
+    import win32event
+    import servicemanager
+    import sys
+    
+    
+    class TestService(win32serviceutil.ServiceFramework):
+    
+        _svc_name_ = "TEST_PYTHON"
+        _svc_display_name_ = "TEST_PYTHON"
+        _svc_description_ = "Test Windows Python Service"
+    
+        def __init__(self, args):
+            super().__init__(args)
+            self.stop_event = win32event.CreateEvent(None, 0, 0, None)
+    
+        def SvcStop(self):
+            self.ReportServiceStatus(win32service.SERVICE_STOP_PENDING)
+            win32event.SetEvent(self.stop_event)
+    
+        def SvcDoRun(self):
+    
+            servicemanager.LogInfoMsg("Service starting")
+    
+            self.ReportServiceStatus(win32service.SERVICE_RUNNING)
+    
+            win32event.WaitForSingleObject(
+                self.stop_event,
+                win32event.INFINITE
+            )
+    
+            servicemanager.LogInfoMsg("Service stopping")
+    
+    
+    if __name__ == "__main__":
+        if len(sys.argv) == 1:
+            servicemanager.Initialize()
+            servicemanager.PrepareToHostSingle(TestService)
+            servicemanager.StartServiceCtrlDispatcher()
+        else:
+            win32serviceutil.HandleCommandLine(TestService)

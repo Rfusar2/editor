@@ -17,7 +17,6 @@ filetype
         - kta-form
         - download-file
         - utils
-        - class
 
     html:
         - html
@@ -28,6 +27,7 @@ filetype
     python:
         - type
         - cmd
+        - service (win32)
 
     css:
         - animations

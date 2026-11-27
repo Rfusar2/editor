@@ -1,6 +1,5 @@
-RF-GUI-System	help_windows.txt	/*RF-GUI-System*
+RF-GUI_System	help_windows.txt	/*RF-GUI_System*
 RF-GitDocs	help_manual_custom.txt	/*RF-GitDocs*
-RF-custom-powershell	help_windows.txt	/*RF-custom-powershell*
 RF-custom_config_menu	shortcut.txt	/*RF-custom_config_menu*
 RF-custom_snippets	snippet.txt	/*RF-custom_snippets*
 RF-docs_csc.exe	help_windows.txt	/*RF-docs_csc.exe*
@@ -11,6 +10,8 @@ RF-golang-mongoDB	golang.txt	/*RF-golang-mongoDB*
 RF-help_manual_custom_1	mylua.txt	/*RF-help_manual_custom_1*
 RF-kta-help	kta.txt	/*RF-kta-help*
 RF-menu-nvim-custom	mylua.txt	/*RF-menu-nvim-custom*
+RF-pagine-senza-certificato	help_windows.txt	/*RF-pagine-senza-certificato*
+RF-powershell	help_windows.txt	/*RF-powershell*
 RF-reset-Windows-license	help_windows.txt	/*RF-reset-Windows-license*
 RF-script_with_class	mylua.txt	/*RF-script_with_class*
 RF-special-char	specialChar.txt	/*RF-special-char*

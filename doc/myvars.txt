@@ -6,7 +6,6 @@
         open_url(url)
         restart_nvim()
         log(obj)
-        studies(keymap) //TODO
 
     custom_editor_status
         ShowPlugs()

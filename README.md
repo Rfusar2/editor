@@ -3,11 +3,6 @@
 ![MyBadge](https://img.shields.io/badge/Version-0.6.30-purple)
 ![MyBadge](https://img.shields.io/badge/NewFeatures-3-blue)
 
-### Features
-
-- [x]  [Some shortcut](lua/core/help.lua)
-- [x]  Lsp Server Python, [here](lua/core/lsp_server/pyright.lua)
-
 <details>
     <summary>Consts of a correct configuration (CUSTOM MENU)</summary>
 
